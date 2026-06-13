@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Vault",
+  "description": "Sovereign Identity & Cryptographic Data Vault for AURELIA Browser",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
